@@ -1,0 +1,12 @@
+.webhook_secret
+config.json
+scripts/config.json
+state/
+scripts/state/
+inbound/
+scripts/inbound/
+*.log
+login-qr.png
+login-url.txt
+node_modules/
+.DS_Store

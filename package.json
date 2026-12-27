@@ -1,0 +1,27 @@
+{
+  "name": "wechat-clawbot-bridge",
+  "version": "1.0.0",
+  "description": "Connect a personal WeChat account to an AI agent via Tencent's official @tencent-weixin/openclaw-weixin plugin and an HMAC-signed webhook bridge.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "login": "bash scripts/start-login.sh",
+    "start": "bash scripts/start-bridge.sh",
+    "status": "bash scripts/status.sh",
+    "reply": "node scripts/reply.mjs"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "keywords": [
+    "wechat",
+    "clawbot",
+    "openclaw",
+    "webhook",
+    "agent",
+    "skill"
+  ]
+}

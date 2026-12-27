@@ -1,0 +1,7 @@
+{
+  "webhookUrl": "https://your-agent-webhook-endpoint",
+  "signatureHeader": "X-WeChat-Signature",
+  "secretFile": ".webhook_secret",
+  "ownerOnly": true,
+  "typingIndicator": true
+}
