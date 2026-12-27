@@ -1,5 +1,5 @@
 {
-  "name": "wechat-clawbot-bridge",
+  "name": "wechat-clawbot-bridge-skill",
   "version": "1.0.0",
   "description": "Connect a personal WeChat account to an AI agent via Tencent's official @tencent-weixin/openclaw-weixin plugin and an HMAC-signed webhook bridge.",
   "type": "module",
